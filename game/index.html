@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>WINDWARD COURIER — ride wind ribbons through storm rings to deliver the mail</title>
+<meta name="description" content="A flight game about riding visible wind ribbons through storm rings to deliver the mail: 36 routes, 8 aircraft, 12 terrain zones, 240 rings, 18 weather patterns, 24 upgrades, 6 storm bosses.">
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #0b1220; }
+  #game { display: block; touch-action: none; cursor: pointer; }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<!-- Plain classic scripts (no modules, no network): the game opens offline
+     straight from disk as well as from any static server. -->
+<script src="src/data.js"></script>
+<script src="src/engine.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/input.js"></script>
+<script src="src/render.js"></script>
+<script src="src/ui.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
